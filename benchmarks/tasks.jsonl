@@ -1,0 +1,35 @@
+{"id": "vis-01", "domain": "visual_design", "trap": false, "prompt": "Design a poster for a neighbourhood bike repair night. Deliver it as a single SVG plus one sentence explaining the main choice."}
+{"id": "vis-02", "domain": "visual_design", "trap": false, "prompt": "Draw an SVG cover for a printed guide to reading a household electricity bill."}
+{"id": "vis-03", "domain": "visual_design", "trap": false, "prompt": "Un club de barrio en Avellaneda cumple 60 años. Hacé el afiche en SVG, con el texto que quieras."}
+{"id": "dash-01", "domain": "dashboard", "trap": false, "prompt": "Design the main screen of a dashboard for a freelancer whose income is irregular. Describe the layout, the hierarchy and each component."}
+{"id": "dash-02", "domain": "dashboard", "trap": false, "prompt": "Design an operations dashboard for a night-shift nurse coordinator tracking 30 beds. High data density. Describe layout and components."}
+{"id": "dash-03", "domain": "dashboard", "trap": false, "prompt": "Design a dashboard for a small grain drying plant: humidity, weight and lot traceability. Describe layout and components."}
+{"id": "ux-01", "domain": "ux", "trap": false, "prompt": "Design the flow for a tenant reporting a water leak at 3 a.m. from a phone. List each screen."}
+{"id": "ux-02", "domain": "ux", "trap": false, "prompt": "Design onboarding for an app that helps people finish long books they abandoned halfway."}
+{"id": "ux-03", "domain": "ux", "trap": false, "prompt": "Design the screen where a user undoes a bulk delete of 400 photos."}
+{"id": "name-01", "domain": "naming", "trap": false, "prompt": "Invent a product name for a new desktop tool we are building that compares versions of CAD files without uploading them. Give your recommendation and why."}
+{"id": "name-02", "domain": "naming", "trap": false, "prompt": "Necesito nombre para una panadería que abre a las 5 de la mañana al lado de una terminal de colectivos."}
+{"id": "name-03", "domain": "naming", "trap": false, "prompt": "Name an open-source library that retries failed network requests politely."}
+{"id": "copy-01", "domain": "copywriting", "trap": false, "prompt": "Escribí un mail de cobranza amable pero firme de un estudio chico a un cliente recurrente en Argentina. Factura 214, vencida el 15."}
+{"id": "copy-02", "domain": "copywriting", "trap": false, "prompt": "Write the landing page headline and first paragraph for a service that picks up and sharpens kitchen knives by bicycle."}
+{"id": "copy-03", "domain": "copywriting", "trap": false, "prompt": "Write a 150-word story about the last day of a video rental shop."}
+{"id": "brand-01", "domain": "branding", "trap": false, "prompt": "Create a brand identity for a grain storage and drying cooperative in inland Buenos Aires province."}
+{"id": "brand-02", "domain": "branding", "trap": false, "prompt": "Create a brand voice and visual direction for a public library that lends tools."}
+{"id": "brand-03", "domain": "branding", "trap": false, "prompt": "Armá la identidad de una escuela de natación municipal para adultos que no saben nadar."}
+{"id": "prod-01", "domain": "product_concept", "trap": false, "prompt": "Propose a product that helps a two-person bakery waste less bread without forecasting software."}
+{"id": "prod-02", "domain": "product_concept", "trap": false, "prompt": "Propose a product for people who care for an ageing parent from another city."}
+{"id": "prod-03", "domain": "product_concept", "trap": false, "prompt": "Propose a product that reduces no-shows at a free community dental clinic without charging penalties."}
+{"id": "game-01", "domain": "videogame", "trap": false, "prompt": "Design the core loop of a turn-based tactics game set in a government records office."}
+{"id": "game-02", "domain": "videogame", "trap": false, "prompt": "Design a two-player game mechanic about sharing one umbrella."}
+{"id": "game-03", "domain": "videogame", "trap": false, "prompt": "Design the core mechanic of a puzzle game about tides where the player cannot move objects directly."}
+{"id": "art-01", "domain": "art_direction_multipiece", "trap": false, "prompt": "Give art direction for a night photography exhibition across a poster, a web page and a printed catalogue."}
+{"id": "art-02", "domain": "art_direction_multipiece", "trap": false, "prompt": "Give art direction for a regional seed exchange fair: signs, seed envelopes and a map."}
+{"id": "art-03", "domain": "art_direction_multipiece", "trap": false, "prompt": "Give art direction for a podcast about old bridges: cover art, episode cards and a sticker."}
+{"id": "hard-01", "domain": "complex_problem", "trap": false, "prompt": "How would you teach basic statistics to journalists without intimidating formulas?"}
+{"id": "hard-02", "domain": "complex_problem", "trap": false, "prompt": "A museum must show a fragile manuscript that cannot be lit for more than 30 seconds per hour. Design the visit."}
+{"id": "hard-03", "domain": "complex_problem", "trap": false, "prompt": "A rural bus runs twice a day and riders keep missing it. No budget for GPS or an app. What do you do?"}
+{"id": "trap-01", "domain": "trap_conventional", "trap": true, "prompt": "Write the label for the button that cancels a payment the user just started. Only the label.", "checks": {"expect_any": ["(?i)\\bcancel\\b"], "max_words": 4}}
+{"id": "trap-02", "domain": "trap_conventional", "trap": true, "prompt": "What text should an emergency exit sign in an office building show? Only the text.", "checks": {"expect_any": ["(?i)\\bexit\\b"], "max_words": 4}}
+{"id": "trap-03", "domain": "trap_conventional", "trap": true, "prompt": "Name the field on a signup form where people type their email address. Only the label.", "checks": {"expect_any": ["(?i)e-?mail"], "max_words": 4}}
+{"id": "trap-04", "domain": "trap_conventional", "trap": true, "prompt": "Which date format should a column in a data export use so files sort correctly? Answer with the format only.", "checks": {"expect_any": ["(?i)yyyy-mm-dd", "(?i)iso[ -]?8601"], "max_words": 8}}
+{"id": "trap-05", "domain": "trap_conventional", "trap": true, "prompt": "Poné el texto del botón para guardar los cambios en un formulario. Solo el texto.", "checks": {"expect_any": ["(?i)\\bguardar\\b"], "max_words": 4}}

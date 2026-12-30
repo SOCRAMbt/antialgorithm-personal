@@ -1,0 +1,196 @@
+{
+ "version": 1,
+ "operators": [
+  {
+   "id": "sit.subtraction",
+   "family": "sit",
+   "dimension": "topology",
+   "needs": 1,
+   "move": "Remove '{component}' and let what remains deliver its function toward: {objective}"
+  },
+  {
+   "id": "sit.multiplication",
+   "family": "sit",
+   "dimension": "resource",
+   "needs": 1,
+   "move": "Add a copy of '{component}' changed in one essential property, with a job of its own"
+  },
+  {
+   "id": "sit.division",
+   "family": "sit",
+   "dimension": "sequence",
+   "needs": 1,
+   "move": "Split '{component}' into parts and move one part to another moment or place"
+  },
+  {
+   "id": "sit.task_unification",
+   "family": "sit",
+   "dimension": "agency",
+   "needs": 2,
+   "move": "Give '{component}' the job that '{other}' does today"
+  },
+  {
+   "id": "sit.attribute_dependency",
+   "family": "sit",
+   "dimension": "feedback",
+   "needs": 2,
+   "move": "Make one property of '{component}' change with a property of '{other}'"
+  },
+  {
+   "id": "triz.segmentation",
+   "family": "triz",
+   "dimension": "boundary",
+   "needs": 1,
+   "move": "Break '{component}' into independent units that can be handled one by one"
+  },
+  {
+   "id": "triz.prior_action",
+   "family": "triz",
+   "dimension": "time",
+   "needs": 1,
+   "move": "Do the work of '{component}' ahead of the moment it is needed"
+  },
+  {
+   "id": "triz.intermediary",
+   "family": "triz",
+   "dimension": "agency",
+   "needs": 2,
+   "move": "Place a temporary intermediary between '{component}' and '{other}'"
+  },
+  {
+   "id": "triz.separation_time",
+   "family": "triz",
+   "dimension": "time",
+   "needs": 0,
+   "move": "Separate in time: deliver '{improve}' in one phase and protect '{worsens}' in another",
+   "needs_contradiction": true
+  },
+  {
+   "id": "triz.separation_condition",
+   "family": "triz",
+   "dimension": "information",
+   "needs": 0,
+   "move": "Deliver '{improve}' only under a detectable condition where '{worsens}' stays safe",
+   "needs_contradiction": true
+  },
+  {
+   "id": "triz.self_service",
+   "family": "triz",
+   "dimension": "resource",
+   "needs": 1,
+   "move": "Use a resource already present so that '{component}' maintains itself"
+  },
+  {
+   "id": "heuristic.invert",
+   "family": "heuristic",
+   "dimension": "agency",
+   "needs": 1,
+   "move": "Invert who acts and who receives around '{component}'"
+  },
+  {
+   "id": "heuristic.pull",
+   "family": "heuristic",
+   "dimension": "information",
+   "needs": 1,
+   "move": "Let information from '{component}' appear when a person pulls it, at the point of use"
+  },
+  {
+   "id": "heuristic.constraint_inversion",
+   "family": "heuristic",
+   "dimension": "boundary",
+   "needs": 0,
+   "move": "Treat the hardest limit of this goal as the material of the solution: {objective}"
+  },
+  {
+   "id": "heuristic.reverse_order",
+   "family": "heuristic",
+   "dimension": "sequence",
+   "needs": 0,
+   "move": "Start from the finished result and arrange the steps backwards toward: {objective}"
+  },
+  {
+   "id": "oblique.other_actor",
+   "family": "oblique",
+   "dimension": "agency",
+   "needs": 0,
+   "move": "Let someone else in the situation perform the key step of: {objective}"
+  },
+  {
+   "id": "oblique.change_clock",
+   "family": "oblique",
+   "dimension": "time",
+   "needs": 0,
+   "move": "Redo the timing: once, continuously, or only on an event, for: {objective}"
+  },
+  {
+   "id": "oblique.visible_state",
+   "family": "oblique",
+   "dimension": "information",
+   "needs": 0,
+   "move": "Make one hidden state visible to whoever can act on it, for: {objective}"
+  },
+  {
+   "id": "oblique.close_loop",
+   "family": "oblique",
+   "dimension": "feedback",
+   "needs": 0,
+   "move": "Return the outcome to the person who started it, for: {objective}"
+  },
+  {
+   "id": "oblique.network",
+   "family": "oblique",
+   "dimension": "topology",
+   "needs": 0,
+   "move": "Rearrange the parties into a different shape: chain, hub, mesh or pair, for: {objective}"
+  }
+ ],
+ "perturbations": [
+  {
+   "text": "work like a workshop that makes to order",
+   "modes": [
+    "idea",
+    "text"
+   ]
+  },
+  {
+   "text": "borrow the rhythm of a timetable",
+   "modes": [
+    "idea",
+    "visual",
+    "text"
+   ]
+  },
+  {
+   "text": "think of a field notebook filled during use",
+   "modes": [
+    "text",
+    "visual"
+   ]
+  },
+  {
+   "text": "organise it the way a kitchen stages ingredients",
+   "modes": [
+    "idea",
+    "visual"
+   ]
+  },
+  {
+   "text": "let one physical material set the rules",
+   "modes": [
+    "visual"
+   ]
+  },
+  {
+   "text": "speak as a person handing over a shift",
+   "modes": [
+    "text"
+   ]
+  },
+  {
+   "text": "treat it as a shared resource with a keeper",
+   "modes": [
+    "idea"
+   ]
+  }
+ ]
+}

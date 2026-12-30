@@ -1,0 +1,9 @@
+{
+  "version": "2026.12.30",
+  "language": "es",
+  "note": "Lista curada a mano, sin corpus de frecuencias. Un acierto es una señal para revisar.",
+  "names": ["éter", "nexo", "lumen", "cénit", "sinergia", "cuántico", "aurora", "aria", "luna", "nova"],
+  "full_names": ["elena vargas", "mateo rivera", "sofía martínez", "lucas herrera"],
+  "stems": ["nexo", "lumin", "sinerg", "cuant", "innova"],
+  "affixes": ["tech", "flow", "hub", "ia", "ai", "lab", "labs", "ify", "ly", "io", "net", "soft", "sys", "plus"]
+}

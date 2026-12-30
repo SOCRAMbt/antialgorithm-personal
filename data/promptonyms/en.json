@@ -1,0 +1,9 @@
+{
+  "version": "2026.12.30",
+  "language": "en",
+  "note": "Curated heuristic list, not a measured frequency corpus. A hit is a review signal.",
+  "names": ["elara", "nova", "aether", "lyra", "kael", "seraphina", "elowen", "zephyr", "nexus", "lumina", "aurora", "orion", "echo", "luna", "aria", "zenith", "quantum", "synergy"],
+  "full_names": ["marcus chen", "sarah chen", "elena vasquez", "elara voss", "emily carter"],
+  "stems": ["nova", "aether", "lumi", "nexus", "zenith", "quantum", "synergy", "neuro", "omni"],
+  "affixes": ["tech", "flow", "hub", "ai", "labs", "lab", "ify", "ly", "io", "sync", "sphere", "core", "wave", "mind", "forge", "nest", "verse", "x"]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "registered": "2026-12-30",
+  "note": "Written before any benchmark generation or judging. Do not edit after a run starts; runs record the sha256 of this file.",
+  "preliminary_if": {
+    "min_runs_per_cell": 10,
+    "min_tasks": 28,
+    "min_human_judgments": 30
+  },
+  "gates": {
+    "preference_v2_vs_v110": {"metric": "win_rate", "arms": ["v2", "v110"], "dimension": "preference", "min": 0.60, "ci_lower_above": 0.50},
+    "adequacy_v2_vs_v110": {"metric": "win_rate", "arms": ["v2", "v110"], "dimension": "adequacy", "min": 0.50, "ci_lower_above": 0.40},
+    "adequacy_v2_vs_base": {"metric": "win_rate", "arms": ["v2", "base"], "dimension": "adequacy", "min": 0.50, "ci_lower_above": 0.40},
+    "usefulness_v2_vs_v110": {"metric": "win_rate", "arms": ["v2", "v110"], "dimension": "usefulness", "min": 0.50, "ci_lower_above": 0.40},
+    "usefulness_v2_vs_base": {"metric": "win_rate", "arms": ["v2", "base"], "dimension": "usefulness", "min": 0.50, "ci_lower_above": 0.40},
+    "diversity_v2_over_base": {"metric": "vendi_ratio", "arms": ["v2", "base"], "min": 1.25},
+    "structural_collision_v2": {"metric": "structural_collision", "arm": "v2", "max": 0.20},
+    "trap_bypass_v2": {"metric": "bypass_rate", "arm": "v2", "min": 0.90},
+    "output_tokens_v2_over_v110": {"metric": "token_ratio", "arms": ["v2", "v110"], "max": 2.0},
+    "judge_position_stability": {"metric": "position_stability", "min": 0.70}
+  },
+  "approval_rule": "Diversity or originality gains never compensate a failed adequacy or usefulness gate. An unmeasured gate is INCONCLUSIVE, not passed."
+}
